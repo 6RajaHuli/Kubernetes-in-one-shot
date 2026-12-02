@@ -1,0 +1,12 @@
+kind: service
+apiversion: v1
+metadata :
+	name: nginx-service
+	namespace: nginx
+spec:
+	selectors:
+	- protocol: TCP
+	port: 80
+	targetport: 80
+   type:ClusterIp
+ 
